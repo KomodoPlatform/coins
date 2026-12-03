@@ -1,5 +1,32 @@
 [
   {
+    "coin": "FNX",
+    "name": "fenixon",
+    "fname": "FENIXON",
+    "rpcport": 9332,
+    "pubtype": 0,
+    "p2shtype": 5,
+    "wiftype": 128,
+    "bech32_hrp": "fnx",
+    "txfee": 10000,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/84'/0'/0'",
+    "explorers": [
+      "https://fenixoncoin.xyz"
+    ],
+       "links": {
+      "github": "https://github.com/miska199378-maker/fenixon-core
+      "homepage": "https://fenixoncoin.xyz",
+      "telegram": "https://t.me/fenixon_fnx
+      "twitter": "https://x.com/FENIXONoffkqv
+      "bitcointalk": "https://bitcointalk.org/index.php?topic=5600910.0
+    }
+
+    },
+
+  {
     "coin": "SC",
     "fname": "Siacoin",
     "mm2": 1,
