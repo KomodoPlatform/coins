@@ -17270,5 +17270,27 @@
       "github": "https://github.com/casraw/cascoin",
       "homepage": "https://cascoin.net"
     }
+  },
+  {
+    "coin": "FBIT",
+    "name": "fewbit",
+    "fname": "FewBit",
+    "sign_message_prefix": "DarkCoin Signed Message:\n",
+    "rpcport": 1154,
+    "pubtype": 35,
+    "p2shtype": 16,
+    "wiftype": 128,
+    "mm2": 1,
+    "confpath": "USERHOME/.fewbitcore/fewbit.conf",
+    "required_confirmations": 1,
+    "avg_blocktime": 120,
+    "protocol": {
+      "type": "UTXO"
+    },
+    "derivation_path": "m/44'/200'",
+    "links": {
+      "github": "https://github.com/fewbit-network/Core-Wallet",
+      "homepage": "https://info.fewbit.online"
+    }
   }
 ]
